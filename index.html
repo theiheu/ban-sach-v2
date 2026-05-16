@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sách Hay - Sách Hay Cho Người Việt</title>
+  <meta name="description" content="Sách Hay - Khám phá những cuốn sách self-help best-seller, giúp bạn thay đổi tư duy và cuộc sống.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body id="home-page">
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo">📚 Sách Hay</a>
+      <button class="hamburger" id="hamburger" aria-label="Menu">☰</button>
+      <div class="nav-links" id="nav-links">
+        <a href="index.html" class="active">Trang chủ</a>
+        <a href="sach.html">Danh mục</a>
+        <a href="gio-hang.html">Giỏ hàng (<span id="cart-count">0</span>)</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero-content">
+      <h1>Sách Hay Cho Người Việt</h1>
+      <p>Khám phá những cuốn sách self-help best-seller, giúp bạn thay đổi tư duy và cuộc sống.</p>
+      <a href="#books" class="btn btn-primary btn-lg">Khám phá ngay</a>
+    </div>
+  </section>
+
+  <!-- Featured Books -->
+  <section class="section" id="books">
+    <div class="container">
+      <h2 class="section-title">Sách Nổi Bật</h2>
+      <div class="book-grid" id="featured-grid"></div>
+    </div>
+  </section>
+
+  <!-- Categories -->
+  <section class="section bg-white">
+    <div class="container">
+      <h2 class="section-title">Danh Mục Sách</h2>
+      <div class="category-grid">
+        <a href="sach.html?cat=Phát triển bản thân" class="category-card">
+          <div class="category-icon">📚</div>
+          <div class="category-name">Phát triển bản thân</div>
+        </a>
+        <a href="sach.html?cat=Tài chính" class="category-card">
+          <div class="category-icon">💰</div>
+          <div class="category-name">Tài chính</div>
+        </a>
+        <a href="sach.html?cat=Tâm lý" class="category-card">
+          <div class="category-icon">🧠</div>
+          <div class="category-name">Tâm lý</div>
+        </a>
+        <a href="sach.html?cat=Kỹ năng sống" class="category-card">
+          <div class="category-icon">🛠</div>
+          <div class="category-name">Kỹ năng sống</div>
+        </a>
+        <a href="sach.html?cat=Kinh doanh" class="category-card">
+          <div class="category-icon">📈</div>
+          <div class="category-name">Kinh doanh</div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Us -->
+  <section class="section">
+    <div class="container">
+      <div class="features-grid">
+        <div class="feature-card">
+          <div class="feature-icon">🚚</div>
+          <h3>Miễn phí vận chuyển</h3>
+          <p>Cho đơn hàng trên 200.000₫</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">💳</div>
+          <h3>Thanh toán khi nhận hàng</h3>
+          <p>Kiểm tra hàng trước khi thanh toán</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">🔄</div>
+          <h3>Đổi trả trong 7 ngày</h3>
+          <p>Hoàn tiền 100% nếu không hài lòng</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <h3>📚 Sách Hay</h3>
+          <p>Mang tri thức đến mọi nhà. Sách self-help chất lượng cho người Việt.</p>
+        </div>
+        <div class="footer-links">
+          <h4>Liên kết</h4>
+          <a href="index.html">Trang chủ</a>
+          <a href="sach.html">Danh mục sách</a>
+          <a href="gio-hang.html">Giỏ hàng</a>
+        </div>
+        <div class="footer-links">
+          <h4>Hỗ trợ</h4>
+          <a href="#">Liên hệ</a>
+          <a href="#">Chính sách đổi trả</a>
+          <a href="#">Hướng dẫn mua hàng</a>
+        </div>
+      </div>
+      <div class="footer-bottom">© 2026 Sách Hay. All rights reserved.</div>
+    </div>
+  </footer>
+
+  <a href="gio-hang.html" class="floating-cart" id="floating-cart">🛒 <span id="fc-count">0</span></a>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
